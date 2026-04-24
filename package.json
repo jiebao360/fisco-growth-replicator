@@ -1,0 +1,28 @@
+{
+  "name": "fisco-growth-replicator",
+  "version": "1.0.0",
+  "description": "菲诗蔻增长复刻技能 - AI+电商 10 倍增长方法论，可复制、可落地、可规模化",
+  "main": "scripts/generate-script.sh",
+  "scripts": {
+    "start": "./scripts/generate-script.sh",
+    "analyze": "./scripts/analyze-influencer.sh",
+    "replicate": "./scripts/replicate-viral.sh"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "fisco",
+    "growth",
+    "ecommerce",
+    "ai-content",
+    "influencer-matrix",
+    "seedance",
+    "viral-replication"
+  ],
+  "author": "主助手（三省六部虾群）",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jiebao360/openclaw-san-sheng-liu-bu-lobster"
+  }
+}
